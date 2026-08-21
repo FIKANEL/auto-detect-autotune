@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Zip archives & temporary builds
+*.zip
+AutoDetectAutotune (1)/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
