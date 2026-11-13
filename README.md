@@ -77,3 +77,5 @@ Parameter:
 └── README.md               -> Dokumentasi ini
 ```
 
+## Lisensi
+MIT, lihat [LICENSE](LICENSE).
